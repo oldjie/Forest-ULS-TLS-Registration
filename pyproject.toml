@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forest-lidar-registration"
+version = "0.1.0"
+description = "Rigid registration of terrestrial and airborne forest LiDAR point clouds"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11", "open3d>=0.19", "laspy[lazrs]>=2.5"]
+
+[project.scripts]
+forestreg = "forestreg.__main__:main"
+
+[tool.setuptools]
+packages = ["forestreg"]
